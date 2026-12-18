@@ -5,10 +5,7 @@
   <img src="assets/name-light.png" alt="Shamim Jobayer" height="90">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.png">
-  <img src="assets/tagline-light.png" alt="SDET turned product builder. Test automation × AI-assisted development" height="80">
-</picture>
+### SDET turned product builder · Test automation × AI-assisted development
 
 Building shipped products, not just test suites
 
