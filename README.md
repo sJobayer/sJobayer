@@ -91,23 +91,6 @@ Earlier work focused on cross-platform automation frameworks: Selenium WebDriver
 
 ---
 
-## 📊 GitHub activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sJobayer&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff">
-  <img alt="Shamim's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sJobayer&show_icons=true&theme=transparent&hide_border=true&title_color=0969da&icon_color=0969da">
-</picture>
-
-</div>
-
-<!-- Optional: coding-time stats from waka-readme-stats. Add the workflow, then this block fills in automatically. -->
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
----
-
 <div align="center">
 
 ### Let's talk
