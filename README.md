@@ -1,8 +1,14 @@
 <div align="center">
 
-# Shamim Jobayer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.png">
+  <img src="assets/name-light.png" alt="Shamim Jobayer" height="90">
+</picture>
 
-### SDET turned product builder · Test automation × AI-assisted development
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.png">
+  <img src="assets/tagline-light.png" alt="SDET turned product builder. Test automation × AI-assisted development" height="80">
+</picture>
 
 Building shipped products, not just test suites
 
@@ -31,8 +37,8 @@ That mix is the point: I build fast, and I test like someone who has spent years
 
 | Project | What it does | Stack | Status |
 | :-- | :-- | :-- | :-- |
-| 📓 **[Loglyt](https://loglyt.com)** | Trading journal for US-equity day traders. Import CSV trades, auto-enrich with float, dilution risk and news, tag to playbooks, analyze. | TypeScript · Supabase · Edge Functions | 🟢 Live |
-| 🔎 **[Stocklyt](https://stocklyt.com)** | Risk-first stock scanner. Type a ticker, get float, cash runway, reverse-split history and SEC EDGAR filing signals, colour-coded against your own rules. | TypeScript · Supabase · SEC EDGAR | 🟢 Live |
+| <img src="assets/loglyt.png" width="20" height="20" align="center" alt=""> **[Loglyt](https://loglyt.com)** | Trading journal for US-equity day traders. Import CSV trades, auto-enrich with float, dilution risk and news, tag to playbooks, analyze. | TypeScript · Supabase · Edge Functions | 🟢 Live |
+| <img src="assets/stocklyt.png" width="20" height="20" align="center" alt=""> **[Stocklyt](https://stocklyt.com)** | Risk-first stock scanner. Type a ticker, get float, cash runway, reverse-split history and SEC EDGAR filing signals, colour-coded against your own rules. | TypeScript · Supabase · SEC EDGAR | 🟢 Live |
 | 🎧 **Endol** | Personal adaptive soundscape web app, Endel-style. | TypeScript | 🟡 In progress |
 | 🗳️ **CitizenSwipe** | Swipe-style civics study app. | TypeScript · Cloudflare · Convex | 🟡 Prototype |
 | 🐾 **Rooftop Five** | Children's franchise (ages 9–13): books, comics and animation sharing one canon. Series bible and 20-chapter manuscript. | Writing · worldbuilding | 🟡 Draft |
